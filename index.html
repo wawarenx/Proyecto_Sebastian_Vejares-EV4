@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskMaster - Organizador de Tareas</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<h1>TaskMaster</h1>
+
+<form id="taskForm">
+    <label>Título</label>
+    <input type="text" id="titulo">
+    <small class="error" id="errorTitulo"></small>
+
+    <label>Correo</label>
+    <input type="email" id="correo">
+    <small class="error" id="errorCorreo"></small>
+
+    <label>Confirmar Correo</label>
+    <input type="email" id="confirmarCorreo">
+    <small class="error" id="errorConfirmarCorreo"></small>
+
+    <label>Categoría</label>
+    <select id="categoria">
+        <option value="">Seleccione</option>
+        <option>Estudio</option>
+        <option>Trabajo</option>
+        <option>Personal</option>
+    </select>
+    <small class="error" id="errorCategoria"></small>
+
+    <label>Fecha</label>
+    <input type="date" id="fecha">
+    <small class="error" id="errorFecha"></small>
+
+    <button type="submit">Agregar tarea</button>
+</form>
+
+<h2>Tareas</h2>
+<ul id="listaTareas"></ul>
+
+<script src="js/script.js"></script>
+</body>
+</html>
